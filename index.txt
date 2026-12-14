@@ -2,7 +2,7 @@
 2:I[3403,[],""]
 3:I[2615,[],""]
 5:I[2774,[],"ClientPageRoot"]
-6:"static/chunks/app/page-620a05e9eb8ca186.js"
+6:"static/chunks/app/page-9e9555f2ac42f077.js"
 7:I[8527,["974","$6"],"default"]
 a:I[3778,[],"OutletBoundary"]
 b:"$Sreact.suspense"
